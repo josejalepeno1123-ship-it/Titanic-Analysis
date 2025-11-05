@@ -1,0 +1,54 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "48968105-099f-4842-9d68-8fae2caedeb7",
+   "metadata": {},
+   "source": [
+    "# Titanic Survival Analysis\n",
+    "\n",
+    "This project explores patterns in the Titanic dataset using Python, pandas, and seaborn. \n",
+    "\n",
+    "### Key Findings\n",
+    "- 38% of passengers survived.\n",
+    "- First-class and female passengers had the highest survival rates.\n",
+    "- Younger passengers were more likely to survive.\n",
+    "\n",
+    "### Tools used:\n",
+    "- Python\n",
+    "- Pandas\n",
+    "- Seaborn\n",
+    "- Matplotlib"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "0791b952-5776-4c7b-a120-4b1e466118c0",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "anaconda-panel-2023.05-py310",
+   "language": "python",
+   "name": "conda-env-anaconda-panel-2023.05-py310-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.11.5"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
